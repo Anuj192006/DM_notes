@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discrete Mathematics End Semester Notes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">End Semester Companion</p>
+          <h1>Discrete Mathematics Study Dashboard</h1>
+          <p class="brand-copy">
+            Beginner-friendly notes, DPP-style practice, proof templates, and
+            exam-ready answers in one offline app.
+          </p>
+        </div>
+
+        <nav class="unit-nav" id="unitNav" aria-label="Discrete mathematics units"></nav>
+
+        <div class="sidebar-foot">
+          <div class="mini-stat">
+            <span class="mini-stat-label">Built For</span>
+            <strong>Revision + Practice + Writing Better Answers</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-stat-label">Reference Pattern</span>
+            <strong>DPP sheets: logic, SAT, sets, groups, recurrences, fields</strong>
+          </div>
+        </div>
+      </aside>
+
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="icon-button" id="menuToggle" aria-label="Open menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <div class="study-meta">
+              <p class="meta-label">Focused Mode</p>
+              <h2 id="currentUnitLabel">Logic and Applications</h2>
+            </div>
+          </div>
+
+          <div class="topbar-right">
+            <label class="search-shell" for="searchInput">
+              <span class="search-icon">Search</span>
+              <input
+                id="searchInput"
+                type="search"
+                placeholder="Search definitions, formulas, examples, DPP questions..."
+                autocomplete="off"
+              />
+              <button type="button" class="ghost-button" id="clearSearch">Clear</button>
+            </label>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-live="polite">
+              <span class="toggle-label">Dark Mode</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="status-strip">
+          <div class="status-card">
+            <span class="status-label">Study Principle</span>
+            <strong>Understand first, memorize second, practice third.</strong>
+          </div>
+          <div class="status-card">
+            <span class="status-label">Exam Priority</span>
+            <strong>Definitions, theorem conditions, standard proof flow, and solved patterns.</strong>
+          </div>
+          <div class="status-card">
+            <span class="status-label">App Features</span>
+            <strong>Unit filters, subtopic chips, copy buttons, search, responsive notes.</strong>
+          </div>
+        </section>
+
+        <section class="search-results hidden" id="searchResults" aria-live="polite"></section>
+
+        <section class="content-area" id="content"></section>
+      </main>
+    </div>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+      Top
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
